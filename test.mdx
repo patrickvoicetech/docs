@@ -1,0 +1,130 @@
+---
+title: "New file"
+description: "Description of your new file."
+---
+
+# Single/Multi Prompt Agent Overview
+
+\> Choose between single or multi-prompt structures to build AI agents with the right balance of simplicity and control
+
+## Introduction
+
+Retell offers two prompt-based approaches for building conversational agents, each suited to different complexity levels and use cases. Understanding when to use each approach is crucial for creating effective AI phone agents.
+
+## Agent Architecture Options
+
+\<Frame\>
+
+  \<img height="300" src="https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=5f78c7fcda7afe4f28f06b15b1751439" alt="Create Agent Interface" data-og-width="551" data-og-height="505" data-path="images/create_agent.png" data-optimize="true" data-opv="3" srcset="https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?w=280&fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=17fb13fdafe488983559208e538cee4a 280w, https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?w=560&fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=90b3e6ff33fae66be0f3b53c862729ae 560w, https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?w=840&fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=7559bd816ff58eada412b4aaec108c5a 840w, https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?w=1100&fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=437fb873c9d5ab9b9f5c456a46b76569 1100w, https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?w=1650&fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=fc9c1a023d4b3ad0feeb0ec739490dd5 1650w, https://mintcdn.com/retellai/32uO5g9DswfoJ9j7/images/create_agent.png?w=2500&fit=max&auto=format&n=32uO5g9DswfoJ9j7&q=85&s=281c647a525ad9975733769ccf7212be 2500w" /\>
+
+\</Frame\>
+
+1. Single Prompt: Design your agent with one comprehensive prompt
+
+2. Multi-Prompt Tree: Structure your agent with multiple organized prompts
+
+### Single Prompt Agent
+
+A single prompt agent uses one comprehensive prompt to define all agent behaviors, making it the simplest approach to get started.
+
+\<Frame\>
+
+  \<img height="300" src="https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=d6e9732f018667bdd2357552afaad217" alt="Single prompt configuration interface showing a unified prompt field" data-og-width="2377" data-og-height="1200" data-path="images/single_prompt.png" data-optimize="true" data-opv="3" srcset="https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?w=280&fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=3af60b31f452fb0a78caf3ff5c7bbae3 280w, https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?w=560&fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=4574d1fdd2ae36eacdc2822dd46960b9 560w, https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?w=840&fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=7c80689f22187cbb4030dc7ae4e3365e 840w, https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?w=1100&fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=4c97d95745d284f386480fe866a862fa 1100w, https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?w=1650&fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=2ddb72221fb80bd4d6cc34ae0ae1e5ab 1650w, https://mintcdn.com/retellai/pRGcctz_zOqy0mSt/images/single_prompt.png?w=2500&fit=max&auto=format&n=pRGcctz_zOqy0mSt&q=85&s=d5f79a222f6b40af4912d67797b6dd09 2500w" /\>
+
+\</Frame\>
+
+#### When to Use Single Prompt
+
+✅ **Best for:**
+
+\* Simple, straightforward conversations
+
+\* Quick prototypes and testing
+
+\* Agents with 1-3 functions
+
+\* Linear conversation flows
+
+#### Limitations at Scale
+
+As complexity increases, single prompt agents may experience:
+
+1. **Behavioral Drift**: Agent deviates from instructions in edge cases
+
+2. **Function Calling Issues**: Unreliable tool usage with multiple functions
+
+3. **Maintenance Challenges**: Large prompts become difficult to debug and update
+
+4. **Context Confusion**: Agent struggles to track conversation state
+
+\<Note\>
+
+  Consider upgrading to multi-prompt when your single prompt exceeds 500 words or uses more than 3 functions.
+
+\</Note\>
+
+### Multi-Prompt Agent (Recommended)
+
+Multi-prompt agents organize conversations into a structured tree of states, each with its own focused prompt and behavior.
+
+\<Frame\>
+
+  \<img height="300" src="https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=9005f7c8238d0c3e361717831b377319" alt="Multi-prompt tree structure showing connected conversation states" data-og-width="2330" data-og-height="1826" data-path="images/d_2.png" data-optimize="true" data-opv="3" srcset="https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?w=280&fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=df5b9e8833abfb26c074de04845124e3 280w, https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?w=560&fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=ec04b62a14d64bd5b9d7bb49442d6746 560w, https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?w=840&fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=6a7a0a125314d37a7961226d98cf5912 840w, https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?w=1100&fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=756ec46fcd4b1ea54c0243b3ebdc2764 1100w, https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?w=1650&fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=c14a22760cb83cbf8d09105493fe33fa 1650w, https://mintcdn.com/retellai/rxvYffEkEJPRL1KD/images/d_2.png?w=2500&fit=max&auto=format&n=rxvYffEkEJPRL1KD&q=85&s=ad2494c849ee5ac79c4cd003d438c0ba 2500w" /\>
+
+\</Frame\>
+
+#### Key Features
+
+Each state in a multi-prompt agent includes:
+
+\* **Focused Prompt**: Specific instructions for that conversation phase
+
+\* **State-Specific Functions**: Only relevant tools available in each state
+
+\* **Transition Logic**: Clear conditions for moving between states
+
+\* **Context Preservation**: Variables and information flow between states
+
+#### Real-World Example: Lead Qualification
+
+\<Frame\>
+
+  \<img height="300" src="https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=6e40e61c6d297d119c4983acc9071f9e" alt="Lead qualification template showing two-state structure" data-og-width="2265" data-og-height="1273" data-path="images/multi.png" data-optimize="true" data-opv="3" srcset="https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?w=280&fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=c68b58fafabe503907534023c4fa0f39 280w, https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?w=560&fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=0737c1dde5611d5df920849f2103be5c 560w, https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?w=840&fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=8eeccae0cc87f05ee352c829a3c72fcf 840w, https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?w=1100&fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=3928d2235f6babf01148bcfe71a19d67 1100w, https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?w=1650&fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=18ff8489a372f88b8df2664c081f05df 1650w, https://mintcdn.com/retellai/M9QYKZE4hbt00HfL/images/multi.png?w=2500&fit=max&auto=format&n=M9QYKZE4hbt00HfL&q=85&s=44bd14a09d09edd52f5f7b3be496b78b 2500w" /\>
+
+\</Frame\>
+
+This template demonstrates effective state separation:
+
+**State 1: Lead Qualification**
+
+\* Gather customer information
+
+\* Validate requirements
+
+\* No appointment booking functions available
+
+**State 2: Appointment Scheduling**
+
+\* Only accessible after qualification complete
+
+\* Booking functions enabled
+
+\* Context from qualification available
+
+#### Benefits of Multi-Prompt Structure
+
+1. **Predictable Behavior**: Each state has a clear, focused purpose
+
+2. **Easier Debugging**: Issues isolated to specific states
+
+3. **Better Function Control**: Tools available only when appropriate
+
+4. **Scalable Design**: Add new states without affecting existing ones
+
+5. **Team Collaboration**: Different team members can work on different states
+
+\<Tip\>
+
+  Start with our templates to see multi-prompt best practices in action, then customize for your use case.
+
+\</Tip\>
